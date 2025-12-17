@@ -1,0 +1,317 @@
+/* ===============================
+   RESET & BASE
+================================ */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: "Playfair Display", serif;
+  background-color: #0e0e0e;
+  color: #f5f5f5;
+  line-height: 1.6;
+}
+
+/* ===============================
+   COLORS
+================================ */
+:root {
+  --gold: #d4af37;
+  --dark: #0e0e0e;
+  --dark-soft: #141414;
+  --text-muted: #cfcfcf;
+}
+
+/* ===============================
+   HEADER (STICKY)
+================================ */
+.header {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  background: rgba(0, 0, 0, 0.95);
+  padding: 15px 40px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  z-index: 1000;
+}
+
+.logo {
+  color: var(--gold);
+  font-size: 1.6rem;
+  font-weight: bold;
+}
+
+.header nav a {
+  color: #ffffff;
+  text-decoration: none;
+  margin-left: 22px;
+  font-size: 0.95rem;
+}
+
+.header nav a:hover {
+  color: var(--gold);
+}
+
+.cta-btn {
+  background: var(--gold);
+  color: #000 !important;
+  padding: 8px 16px;
+  border-radius: 4px;
+  font-weight: bold;
+}
+
+/* ===============================
+   HERO (HOME)
+================================ */
+.hero {
+  height: 100vh;
+  background: url("../images/hero.jpg") center / cover no-repeat;
+}
+
+.hero-overlay {
+  height: 100%;
+  width: 100%;
+  background: rgba(0, 0, 0, 0.65);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  padding: 20px;
+}
+
+.hero h1 {
+  font-size: 3rem;
+  margin-bottom: 15px;
+}
+
+.hero p {
+  color: var(--text-muted);
+  margin-bottom: 30px;
+}
+
+.hero-buttons a {
+  margin: 8px;
+}
+
+/* ===============================
+   PAGE HERO (INNER PAGES)
+================================ */
+.page-hero {
+  height: 60vh;
+  margin-top: 80px;
+  background-size: cover;
+  background-position: center;
+}
+
+.menu-bg {
+  background-image: url("../images/menu.jpg");
+}
+
+.about-bg {
+  background-image: url("../images/about.jpg");
+}
+
+.contact-bg {
+  background-image: url("../images/contact.jpg");
+}
+
+.location-bg {
+  background-image: url("../images/location.jpg");
+}
+
+.page-overlay {
+  height: 100%;
+  background: rgba(0,0,0,0.6);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.page-overlay h1 {
+  font-size: 2.5rem;
+  color: var(--gold);
+}
+
+/* ===============================
+   BUTTONS
+================================ */
+.btn-primary {
+  background: var(--gold);
+  color: #000;
+  padding: 12px 28px;
+  text-decoration: none;
+  border-radius: 4px;
+  font-weight: bold;
+}
+
+.btn-secondary {
+  border: 1px solid var(--gold);
+  color: var(--gold);
+  padding: 12px 28px;
+  text-decoration: none;
+  border-radius: 4px;
+}
+
+/* ===============================
+   SECTIONS
+================================ */
+.gallery,
+.menu,
+.location-info,
+.content-section {
+  max-width: 1100px;
+  margin: auto;
+  padding: 80px 40px;
+}
+
+h2 {
+  color: var(--gold);
+  margin-bottom: 25px;
+}
+
+/* ===============================
+   GALLERY
+================================ */
+.gallery-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 25px;
+}
+
+.img-box {
+  height: 220px;
+  border: 2px dashed var(--gold);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: var(--gold);
+}
+
+/* ===============================
+   MENU
+================================ */
+.menu-item {
+  display: flex;
+  justify-content: space-between;
+  padding: 15px 0;
+  border-bottom: 1px solid rgba(255,255,255,0.15);
+}
+
+/* ===============================
+   CONTACT
+================================ */
+.contact-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 40px;
+}
+
+.contact-form input,
+.contact-form textarea {
+  width: 100%;
+  padding: 12px;
+  background: #111;
+  border: 1px solid rgba(255,255,255,0.15);
+  color: #fff;
+  margin-bottom: 15px;
+}
+
+.contact-form button {
+  background: var(--gold);
+  border: none;
+  padding: 12px;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+/* ===============================
+   IMAGE PLACEHOLDER
+================================ */
+.image-placeholder {
+  height: 260px;
+  border: 2px dashed var(--gold);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-top: 40px;
+  color: var(--gold);
+}
+
+/* ===============================
+   FOOTER
+================================ */
+footer {
+  background: #000;
+  padding: 60px 40px;
+}
+
+.footer-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 40px;
+}
+
+footer h3 {
+  color: var(--gold);
+  margin-bottom: 15px;
+}
+
+footer p {
+  color: var(--text-muted);
+}
+
+footer iframe {
+  width: 100%;
+  height: 200px;
+  border: none;
+}
+
+.socials a {
+  color: var(--gold);
+  font-size: 24px;
+  margin-right: 18px;
+}
+
+/* ===============================
+   WHATSAPP FLOAT
+================================ */
+.whatsapp-float {
+  position: fixed;
+  bottom: 25px;
+  right: 25px;
+  background: #25D366;
+  color: #fff;
+  padding: 15px;
+  border-radius: 50%;
+  font-size: 26px;
+  z-index: 999;
+}
+
+/* ===============================
+   RESPONSIVE
+================================ */
+@media (max-width: 900px) {
+  .gallery-grid,
+  .footer-grid,
+  .contact-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .header {
+    padding: 15px 20px;
+  }
+
+  .hero h1 {
+    font-size: 2.2rem;
+  }
+}
